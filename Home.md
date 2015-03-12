@@ -1,4 +1,4 @@
-Welcome to the 3600-Midterm wiki!
+# Systems Programming CSCE 3600 Review for the Midterm
 
 Here is a compilation of all the things we need to review for the midterm.
 
