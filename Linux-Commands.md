@@ -1,24 +1,24 @@
 # Linux Commands
 
 - Describe the function of each of the following Linux/Unix commands in 10 words or less.
--- man
--- cd
--- cat
--- ls
--- rm
--- rmdir
--- echo
--- ps
--- chmod
--- top
--- find
--- sort
--- pushd
--- popd
--- source
--- cp
--- mv
--- wc
+  - man - shows manual for commands
+  - cd - changes the directories
+  - cat - concatenates for example (cat file 1, file 2)
+  - ls - list files for example (ls -l)
+  - rm - removes a file from the directory for example (rm file1)
+  - rmdir - removes a directory
+  - echo - prints to terminal i.e. (echo **$myvar**)
+  - ps - The ps command on linux is one of the most basic commands for viewing the processes running on the system. It provides a snapshot of the current processes along with detailed information like user id, cpu usage, memory usage, command name etc.
+  - chmod - the command and system call which may change the access permissions to file system objects (files and directories). It may also alter special mode flags. The request is filtered by the umask. The name is an abbreviation of change mode.
+  - top - provides an ongoing look at processor activity in real time. It displays a listing of the most CPU-intensive tasks on the system, and can provide an interactive interface for manipulating processes. It can sort the tasks by CPU usage, memory usage and run-time.
+  - find
+  - sort
+  - pushd
+  - popd
+  - source
+  - cp
+  - mv
+  - wc
 - Write Linux command-line regular expressions to list files whose names fit some pattern. For example a pattern might be something such as "all file names with 6 characters that start with a 'C' and have an 'a' as the fourth character".
 - Given the name of a Linux command, find out about that command's function and options by using **man**.
 - Using a single Linux command, determine how "busy" the computer is.
