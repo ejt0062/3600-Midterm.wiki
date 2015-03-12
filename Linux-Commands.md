@@ -20,5 +20,5 @@
 -- mv
 -- wc
 - Write Linux command-line regular expressions to list files whose names fit some pattern. For example a pattern might be something such as "all file names with 6 characters that start with a 'C' and have an 'a' as the fourth character".
-- Given the name of a Linux command, find out about that command's function and options by using ****man.
+- Given the name of a Linux command, find out about that command's function and options by using **man**.
 - Using a single Linux command, determine how "busy" the computer is.
